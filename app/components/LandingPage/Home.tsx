@@ -1,26 +1,24 @@
 import Image from "next/image";
+import BigCard from "./BigCard";
 
 export default function Page() {
   return (
     <>
       {/* Fixed Background */}
-      <div className="fixed inset-0 -z-10">
+      <div className="fixed inset-0 " id="home">
         <Image
           src="/home/bghome.png"
           alt="Background"
-          fill
-          priority
-          quality={100}
-          className="object-cover object-center"
+          width={500}
+          height={500}
+          className="object-cover object-center w-full h-full"
         />
 
         {/* Optional Dark Overlay */}
         <div className="absolute inset-0 bg-black/50" />
       </div>
 
-      {/* Page Content */}
-      <main className="relative z-10 min-h-screen">
-      </main>
+      <BigCard />
     </>
   );
 }

@@ -3,6 +3,10 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --gold: #d4af37;
+  --gold-soft: #f4d77d;
+  --black: #050505;
+  --dark: #0b0b0d;
 }
 
 @theme inline {
